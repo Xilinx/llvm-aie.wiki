@@ -173,7 +173,9 @@ In the next episode we'll explain what all of these things actually do...
 
 
 ***
-# `main.cpp`
+# Programs/scripts
+
+## `main.cpp`
 
 ```cpp
 #include "aiev2_locks.h"
@@ -191,7 +193,7 @@ int main() {
 }
 ```
 
-# `main.ld.script`
+## `main.ld.script`
 
 ```
 MEMORY
@@ -238,7 +240,7 @@ _anonymous0 = .;
 PROVIDE(_main = main);
 ```
 
-# `build.sh`
+## `build.sh`
 
 ```bash
 PEANO_INSTALL_DIR=<fill me in.................>
@@ -249,7 +251,7 @@ $PEANO_INSTALL_DIR/bin/clang -O2 --target=aie2-none-unknown-elf main.ll \
   -o fivepi.elf && $PEANO_INSTALL_DIR/bin/llvm-readelf -Ss fivepi.elf
 ```
 
-# `gen_example.py`
+## `gen_example.py`
 
 ```python
 #! /usr/bin/env python
@@ -432,7 +434,7 @@ if __name__ == "__main__":
     build_cdo("fivepi")
 ```
 
-# `xrt.py`
+## `xrt.py`
 
 ```python
 from pathlib import Path
