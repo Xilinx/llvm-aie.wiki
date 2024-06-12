@@ -9,25 +9,25 @@ The AIE platform is like a 12 layer cake where the lower layers aren't cake at a
 # The layers 
 
 * High-level code
-  * ML frameworks like ONNX/torch-mlir that *somehow* lower/translate to LLVM IR;
-    * Many of these go through IREE but not all; 
-  * C/C++ with `aie_api`;
+  * ML frameworks like ONNX/torch-mlir that *somehow* lower/translate to LLVM IR
+    * Many of these go through IREE but not all
+  * C/C++ with `aie_api`
 * Intermediate Representation
-  * MLIR (tensor/loop level transformations);
-  * LLVM IR;
+  * MLIR (tensor/loop level transformations)
+  * LLVM IR
 * Target code gen
-  * Clang/LLVM based compilers like Peano and Chess.
+  * Clang/LLVM based compilers like Peano and Chess
 
 ***
 
 * Device configuration
-  * MLIR-AIE;
-  * AIE-RT;
+  * MLIR-AIE
+  * AIE-RT
 * Launching/loading
-  * IREE;
-  * XRT;
-  * Drivers;
-  * Firmware.
+  * IREE
+  * XRT
+  * Drivers
+  * Firmware
 
 I've drawn a horizontal line to indicate what I think is a rough separation of concerns: above the line are program/code concerns and below the line are device and runtime concerns. Naturally, the line is "fuzzy" (markdown doesn't support fuzzy lines...). Also, for the moment, we'll skip everything above the line.
 Note, IREE stands for Intermediate Representation **Execution Environment** where the bolding emphasises that IREE primarily adds *runtime* infrastructure (most of the codegen components are actually wholly inherited/reused from upstream MLIR).
@@ -87,4 +87,4 @@ Building the right sequence of register writes is only half the challenge - in o
 
 # Runtime
 
-TBD
+TODO
